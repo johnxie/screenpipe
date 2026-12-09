@@ -65,6 +65,7 @@ pub mod sentry;
 pub mod slack;
 pub mod stripe;
 pub mod supabase;
+pub mod taskade;
 pub mod teams;
 pub mod telegram;
 pub mod todoist;
@@ -458,6 +459,7 @@ pub fn all_integrations() -> Vec<Box<dyn Integration>> {
         Box::new(workflowy::Workflowy),
         Box::new(openclaw::OpenClaw),
         Box::new(hermes::Hermes),
+        Box::new(taskade::Taskade),
     ]
 }
 

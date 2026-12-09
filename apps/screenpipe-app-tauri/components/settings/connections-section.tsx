@@ -742,6 +742,7 @@ const INTEGRATION_ICONS: Record<string, React.ReactNode> = {
       </svg>
     ),
     workflowy: <img src="/images/workflowy.svg" alt="Workflowy" className="w-5 h-5" />,
+    taskade: <img src="/images/taskade.svg" alt="Taskade" className="w-5 h-5" />,
 };
 
 export const INTEGRATION_ICON_KEYS = new Set<string>(Object.keys(INTEGRATION_ICONS));
